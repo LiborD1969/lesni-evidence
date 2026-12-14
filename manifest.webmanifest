@@ -1,0 +1,24 @@
+{
+  "name": "Lesní evidence",
+  "short_name": "Lesní evidence",
+  "description": "Offline evidence dříví v lese",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9f0ea",
+  "theme_color": "#17662f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
