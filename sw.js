@@ -1,4 +1,4 @@
-const CACHE='lesni-evidence-offline-v1.0.7';
+const CACHE='lesni-evidence-offline-v1.0.8';
 const ASSETS=['./index.html','./manifest.webmanifest','./icon.svg','./pdf-lib.min.js'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('lesni-evidence-offline-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
